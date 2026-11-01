@@ -1,17 +1,18 @@
 PRODUCT_VERSION_MAJOR = 17
 PRODUCT_VERSION_MINOR = 0
 
-# Increase CR Version with each major release.
-CR_VERSION := 13.2
+ARES_BUILD_DATETIME := $(shell date +%s)
+ARES_BUILD_DATE := $(shell date -d @$(ARES_BUILD_DATETIME) +"%Y%m%d-%H%M%S")
 
 # Internal version
-LINEAGE_VERSION := crDroidAndroid-$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)-$(shell date +%Y%m%d)-$(LINEAGE_BUILD)-v$(CR_VERSION)
+LINEAGE_VERSION := AresOS-$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)-$(LINEAGE_BUILD)-$(ARES_BUILD_DATE)
 
 # Display version
-LINEAGE_DISPLAY_VERSION := v$(CR_VERSION)-$(shell date +%Y%m%d)
+LINEAGE_DISPLAY_VERSION := $(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)-$(shell date -d @$(ARES_BUILD_DATETIME) +%Y%m%d)
 
-# LineageOS version properties
+# AresOS version properties
 PRODUCT_PRODUCT_PROPERTIES += \
-    ro.crdroid.build.version=$(CR_VERSION) \
+    ro.crdroid.build.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR) \
     ro.crdroid.display.version=$(LINEAGE_DISPLAY_VERSION) \
-    ro.crdroid.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)
+    ro.crdroid.version=$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR) \
+    ro.ares.version=$(LINEAGE_VERSION)

@@ -1,12 +1,2 @@
-crDroid Android
+AresOS
 ===========
-
-Getting started
----------------
-
-Please see the [crDroid Project](https://github.com/crdroidandroid/android/blob/16.0/README.mkdn) for building instructions, by device.
-
-
-Submitting patches
-------------------
-Patches are always welcome! Please submit your patches via pull request.

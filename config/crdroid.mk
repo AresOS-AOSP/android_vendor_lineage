@@ -47,7 +47,6 @@ PRODUCT_PACKAGES += \
     LMOFreeform \
     LMOFreeformSidebar \
     OmniJaws \
-    OmniStyle \
     Sandbox \
     ThemeStore
 

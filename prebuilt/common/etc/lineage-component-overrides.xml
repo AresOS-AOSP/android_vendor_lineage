@@ -18,6 +18,7 @@
         <component class=".systemupdateactivity.SettingsSecurityEntryPoint" enabled="false" />
         <component class=".systemupdateactivity.SystemUpdateActivity" enabled="false" />
         <component class=".systemupdate.SystemUpdateSettingsContentProvider" enabled="false" />
+        <component class="com.google.android.finsky.setup.VpaService" enabled="false" />
     </component-override>
 
     <component-override package="com.google.android.dialer">
